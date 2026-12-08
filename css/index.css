@@ -59,6 +59,27 @@ body {
 /* ==========================================================================
    CABEÇALHO FIXO — PREENCHENDO O TOPO TODO E RETO
    ========================================================================== */
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+
+.brand-mark img {
+  display: block;
+  height: 62px;
+  width: auto;
+  /* max-width: 160px; */
+  object-fit: contain;
+}
+
 .top-header-full {
   position: fixed;
   top: 0;
@@ -640,6 +661,7 @@ body {
   .header-nav a {
     font-size: 0.82rem;
   }
+
 }
 
 @media (max-width: 640px) {
