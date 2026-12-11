@@ -1,0 +1,761 @@
+/* ==========================================================================
+   TEMPLATE PSICOLOGIA — PALETA SUAVE (CREME / AREIA / VERDE BOTÂNICO)
+   ========================================================================== */
+:root {
+  --bg-page: #faf7f2;
+  --bg-surface: #ffffff;
+  --bg-surface-soft: #f2ece2;
+  --border-subtle: #e6ddd0;
+  --text-primary: #26221e;
+  --text-secondary: #635b52;
+  --accent: #4f7758;
+  --accent-hover: #3d5e45;
+  --accent-soft: #e8f0ea;
+  --accent-warm: #c98a5b;
+  --whatsapp: #25d366;
+  --whatsapp-dark: #1da851;
+  --shadow-card: 0 14px 32px -18px rgba(38, 34, 30, 0.14);
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.psi-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+/* Cabeçalho */
+.psi-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(250, 247, 242, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.psi-header-inner {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.psi-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.psi-brand-leaf {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px 10px 2px 10px;
+  background: var(--accent);
+}
+
+.psi-nav {
+  display: flex;
+  gap: 22px;
+}
+
+.psi-nav a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.psi-nav a:hover {
+  color: var(--accent-hover);
+}
+
+/* Botões */
+.psi-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.psi-btn-sm {
+  padding: 9px 18px;
+  font-size: 0.85rem;
+}
+
+.psi-btn-full {
+  width: 100%;
+}
+
+.psi-btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 10px 22px -10px rgba(79, 119, 88, 0.55);
+}
+
+.psi-btn-primary:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.psi-btn-ghost {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+.psi-btn-ghost:hover {
+  border-color: var(--accent);
+  color: var(--accent-hover);
+}
+
+/* Banner Visual Único no Topo */
+.psi-visual-banner {
+  padding: 20px 0 8px;
+}
+
+.psi-banner-media {
+  display: block;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  background: var(--bg-surface);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.psi-banner-media:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 38px -18px rgba(38, 34, 30, 0.22);
+}
+
+.psi-banner-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Hero */
+.psi-hero {
+  padding: 64px 0 52px;
+  background: radial-gradient(circle at 82% 20%, rgba(201, 138, 91, 0.14), transparent 45%);
+}
+
+.psi-hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.psi-kicker {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-hover);
+  margin-bottom: 10px;
+}
+
+.psi-hero-copy h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.1vw, 3rem);
+  line-height: 1.15;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.psi-hero-copy p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin-bottom: 24px;
+}
+
+.psi-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.psi-hero-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.psi-hero-highlights span {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+}
+
+.psi-hero-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.psi-hero-quote {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.psi-hero-badge {
+  align-self: flex-start;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent-hover);
+  background: var(--accent-soft);
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+}
+
+/* Seções */
+.psi-section {
+  padding: 64px 0;
+}
+
+.psi-section-alt {
+  background: var(--bg-surface-soft);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.psi-section-head {
+  max-width: 640px;
+  margin-bottom: 28px;
+}
+
+.psi-section-head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3.2vw, 2.15rem);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.psi-section-head p {
+  color: var(--text-secondary);
+}
+
+/* Sintomas / Identificação */
+.psi-symptoms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.psi-symptom-item {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent-warm);
+  border-radius: 14px;
+  padding: 16px 18px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  box-shadow: var(--shadow-card);
+}
+
+.psi-center-cta {
+  margin-top: 28px;
+}
+
+/* Etapas */
+.psi-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.psi-step-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.psi-step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-hover);
+  font-weight: 800;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.psi-step-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  color: var(--text-primary);
+}
+
+.psi-step-card p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Sobre + Moldura de Celular com Folhagens */
+.psi-about-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.psi-phone-frame-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.psi-phone-device {
+  position: relative;
+  z-index: 2;
+  width: 265px;
+  border-radius: 36px;
+  background: #1c1b18;
+  padding: 10px;
+  box-shadow: 0 22px 44px -18px rgba(38, 34, 30, 0.36);
+  border: 2px solid #38352f;
+}
+
+.psi-phone-notch {
+  width: 78px;
+  height: 16px;
+  background: #1c1b18;
+  border-radius: 0 0 12px 12px;
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+.psi-phone-device img {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 26px;
+  background: var(--bg-surface-soft);
+}
+
+.psi-foliage {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.psi-foliage-top {
+  width: 165px;
+  top: 0;
+  left: 4px;
+}
+
+.psi-foliage-bottom {
+  width: 150px;
+  bottom: 0;
+  right: 4px;
+}
+
+.psi-about-copy h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+
+.psi-about-copy p {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  margin-bottom: 14px;
+}
+
+.psi-about-actions {
+  margin-top: 20px;
+}
+
+/* Formulário */
+.psi-form {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.psi-form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.psi-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.psi-field label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.psi-field input,
+.psi-field select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+}
+
+.psi-field input:focus,
+.psi-field select:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: #ffffff;
+}
+
+.psi-form-msg {
+  font-size: 0.88rem;
+  min-height: 20px;
+}
+
+.psi-form-msg.is-error {
+  color: #c2410c;
+  font-weight: 600;
+}
+
+/* Localização com Maps */
+.psi-location-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.psi-location-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.psi-location-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--text-primary);
+}
+
+.psi-location-card p {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+}
+
+.psi-location-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.psi-location-list li {
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 11px 14px;
+}
+
+.psi-location-list strong {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--text-primary);
+}
+
+.psi-location-list span {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.psi-map-frame {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 4px solid var(--bg-surface);
+  box-shadow: var(--shadow-card);
+  min-height: 340px;
+  background: var(--bg-surface);
+}
+
+.psi-map-frame iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  border: 0;
+  display: block;
+}
+
+/* Rodapé com Redes Sociais */
+.psi-footer {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  padding: 48px 0 92px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.psi-footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr 0.9fr;
+  gap: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+}
+
+.psi-footer-title {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.psi-footer-brand p {
+  max-width: 34ch;
+  font-size: 0.92rem;
+}
+
+.psi-footer h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.psi-footer-links ul {
+  list-style: none;
+  display: grid;
+  gap: 7px;
+}
+
+.psi-footer-links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.psi-footer-links a:hover {
+  color: var(--accent-hover);
+}
+
+.psi-social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.psi-social-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.psi-social-list a:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-hover);
+}
+
+.psi-footer-bottom {
+  padding-top: 18px;
+  text-align: center;
+  font-size: 0.84rem;
+}
+
+/* Botões flutuantes */
+.more-models-float {
+  position: fixed;
+  left: 20px;
+  bottom: 22px;
+  z-index: 200;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: var(--radius-pill);
+  background: #14110f;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.more-models-float:hover {
+  transform: translateY(-2px);
+  background: #1d1916;
+  border-color: #f59e0b;
+}
+
+.more-models-float svg {
+  flex-shrink: 0;
+}
+
+.edev-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  line-height: 1;
+}
+
+.edev-e {
+  color: #ffffff;
+}
+
+.edev-dev {
+  color: #f59e0b;
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--whatsapp);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 14px 30px -10px rgba(37, 211, 102, 0.65);
+  z-index: 250;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.08);
+  background: var(--whatsapp-dark);
+}
+
+.whatsapp-float svg {
+  width: 28px;
+  height: 28px;
+}
+
+@media (max-width: 860px) {
+  .psi-hero-grid,
+  .psi-about-grid,
+  .psi-location-grid,
+  .psi-footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .psi-nav {
+    display: none;
+  }
+
+  .psi-visual-banner {
+    padding: 14px 0 4px;
+  }
+
+  .psi-banner-media {
+    border-radius: 16px;
+  }
+
+  .psi-phone-device {
+    width: 245px;
+  }
+
+  .psi-phone-device img {
+    height: 320px;
+  }
+}

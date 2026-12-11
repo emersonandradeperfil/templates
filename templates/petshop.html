@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Shop</title>
+  <meta name="description" content="Banho, tosa, cuidados estéticos, adicionais de shampoo antipulgas e pré-agendamento rápido pelo WhatsApp.">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232B4990'/%3E%3Ccircle cx='11.5' cy='12' r='2' fill='%23FFD72C'/%3E%3Ccircle cx='16' cy='10' r='2' fill='%23FFD72C'/%3E%3Ccircle cx='20.5' cy='12' r='2' fill='%23FFD72C'/%3E%3Cpath d='M16 14.8c-3.3 0-5.7 2.4-5.7 4.8 0 1.7 1.3 2.9 3 2.9 1.1 0 1.7-.5 2.7-.5s1.6.5 2.7.5c1.7 0 3-1.2 3-2.9 0-2.4-2.4-4.8-5.7-4.8z' fill='%23FFD72C'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/petshop.css">
+</head>
+<body>
+  <header class="pet-header">
+    <div class="pet-container pet-header-inner">
+      <a href="#inicio" class="pet-brand">
+        <span class="pet-brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M12 13c-3.5 0-6 2.8-6 5.3 0 1.9 1.5 3.2 3.4 3.2 1.1 0 1.7-.6 2.6-.6s1.5.6 2.6.6c1.9 0 3.4-1.3 3.4-3.2 0-2.5-2.5-5.3-6-5.3zM7.2 8.4c1 .4 1.5 1.8 1.1 3s-1.5 1.9-2.5 1.5-1.5-1.8-1.1-3 1.5-1.9 2.5-1.5zm9.6 0c1-.4 2.1.3 2.5 1.5s-.1 2.6-1.1 3-2.1-.3-2.5-1.5.1-2.6 1.1-3zM10 3c1.1 0 2 1.3 2 3s-.9 3-2 3-2-1.3-2-3 .9-3 2-3zm4 0c1.1 0 2 1.3 2 3s-.9 3-2 3-2-1.3-2-3 .9-3 2-3z"/>
+          </svg>
+        </span>
+        <span>Pet Shop</span>
+      </a>
+
+      <nav class="pet-nav" aria-label="Navegação do Pet Shop">
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#agendamento">Pré-Agendar</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+
+      <a href="#agendamento" class="pet-btn pet-btn-primary pet-btn-sm">Agendar Horário</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO VIBRANTE COM ESPAÇO PARA FOTO PRINCIPAL -->
+    <section id="inicio" class="pet-hero">
+      <div class="pet-container pet-hero-grid">
+        <div class="pet-hero-copy">
+          <span class="pet-pill-tag">Estética Animal &amp; Bem-Estar</span>
+          <h1>Aqui o seu pet sai cheiroso, feliz e tratado como <span class="pet-highlight">celebridade</span></h1>
+          <p>
+            Banho relaxante, tosa na máquina ou tesoura, corte de unhas e cuidados especiais com produtos selecionados. Escolha o serviço, personalize os extras do banho e confirme pelo WhatsApp.
+          </p>
+          <div class="pet-hero-actions">
+            <a href="#agendamento" class="pet-btn pet-btn-primary">Fazer Pré-Agendamento</a>
+            <a href="#servicos" class="pet-btn pet-btn-outline-light">Ver Serviços</a>
+          </div>
+          <div class="pet-hero-chips">
+            <span>Secagem silenciosa</span>
+            <span>Produtos dermatológicos</span>
+            <span>Cães e Gatos</span>
+          </div>
+        </div>
+
+        <div class="pet-hero-visual">
+          <div class="pet-hero-photo-card">
+            <img src="../img/petshop/hero-pet.jpeg" alt="Cachorro e gato felizes após banho e tosa">
+            <span class="pet-sticker pet-sticker-yellow">Muito carinho</span>
+            <span class="pet-sticker pet-sticker-blue">Banho &amp; Tosa</span>
+          </div>
+        </div>
+      </div>
+
+      <svg class="pet-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#FFF9F0" d="M0,48 C240,84 480,10 720,44 C960,78 1200,18 1440,52 L1440,80 L0,80 Z"/>
+      </svg>
+    </section>
+
+    <!-- SERVIÇOS COM CARDS DE IMAGEM + BOTÃO QUE PREENCHE O FORMULÁRIO -->
+    <section id="servicos" class="pet-section">
+      <div class="pet-container">
+        <div class="pet-section-head">
+          <span class="pet-eyebrow">Nossos Serviços</span>
+          <h2>Cuidado completo para o dia a dia do seu melhor amigo</h2>
+          <p>Selecione um serviço para ir direto ao pré-agendamento com a opção já marcada.</p>
+        </div>
+
+        <div class="pet-services-grid">
+          <article class="pet-service-card">
+            <div class="pet-service-img">
+              <img src="../img/petshop/servico-banho.jpeg" alt="Pet tomando banho relaxante">
+              <span class="pet-service-num">01</span>
+            </div>
+            <div class="pet-service-body">
+              <h3>Somente Banho</h3>
+              <p>Banho morno com shampoo neutro ou linha específica, secagem cuidadosa, limpeza de ouvidos e perfume suave.</p>
+              <button type="button" class="pet-btn pet-btn-blue pet-btn-sm select-service-btn" data-service="Somente Banho">
+                Agendar Banho
+              </button>
+            </div>
+          </article>
+
+          <article class="pet-service-card">
+            <div class="pet-service-img">
+              <img src="../img/petshop/servico-banho-tosa.jpeg" alt="Cachorro após banho e tosa completa">
+              <span class="pet-service-num">02</span>
+            </div>
+            <div class="pet-service-body">
+              <h3>Banho e Tosa</h3>
+              <p>Pacote completo com banho, tosa na máquina ou na tesoura conforme a raça, acabamento higiênico e corte de unhas.</p>
+              <button type="button" class="pet-btn pet-btn-blue pet-btn-sm select-service-btn" data-service="Banho e Tosa">
+                Agendar Banho e Tosa
+              </button>
+            </div>
+          </article>
+
+          <article class="pet-service-card">
+            <div class="pet-service-img">
+              <img src="../img/petshop/servico-tosa-higienica.jpeg" alt="Tosa higiênica e aparar pelos">
+              <span class="pet-service-num">03</span>
+            </div>
+            <div class="pet-service-body">
+              <h3>Tosa Higiênica &amp; Acabamento</h3>
+              <p>Aparar pelos das patinhas, região íntima, rosto e barriga para manter o pet leve, limpo e confortável.</p>
+              <button type="button" class="pet-btn pet-btn-blue pet-btn-sm select-service-btn" data-service="Tosa Higiênica">
+                Agendar Tosa Higiênica
+              </button>
+            </div>
+          </article>
+
+          <article class="pet-service-card">
+            <div class="pet-service-img">
+              <img src="../img/petshop/servico-hidratacao.jpeg" alt="Hidratação de pelagem e spa pet">
+              <span class="pet-service-num">04</span>
+            </div>
+            <div class="pet-service-body">
+              <h3>Hidratação &amp; Spa Pelagem</h3>
+              <p>Máscara nutritiva para desembaraço, brilho intenso e maciez em pelagens longas ou ressecadas.</p>
+              <button type="button" class="pet-btn pet-btn-blue pet-btn-sm select-service-btn" data-service="Banho + Hidratação">
+                Agendar Spa
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA DE CLIENTES / ESTRUTURA (VÁRIOS ESPAÇOS PARA FOTOS) -->
+    <section id="galeria" class="pet-section pet-section-blue">
+      <div class="pet-container">
+        <div class="pet-section-head pet-on-dark">
+          <span class="pet-eyebrow">Nossa Galeria</span>
+          <h2>Quem passa por aqui vira estrela</h2>
+          <p>Espaços dedicados para mostrar o ambiente higienizado, os equipamentos e os pets atendidos na loja.</p>
+        </div>
+
+        <div class="pet-gallery-grid">
+          <figure class="pet-polaroid">
+            <img src="../img/petshop/galeria-1.jpeg" alt="Cachorro de gravatinha após o banho">
+            <figcaption>Pronto para passear</figcaption>
+          </figure>
+          <figure class="pet-polaroid">
+            <img src="../img/petshop/galeria-2.jpeg" alt="Gato tranquilo no atendimento">
+            <figcaption>Cuidado especial para gatos</figcaption>
+          </figure>
+          <figure class="pet-polaroid">
+            <img src="../img/petshop/galeria-3.jpeg" alt="Filhote sorrindo após tosa">
+            <figcaption>Primeiros banhos</figcaption>
+          </figure>
+          <figure class="pet-polaroid">
+            <img src="../img/petshop/galeria-4.jpeg" alt="Ambiente limpo e equipado do banho e tosa">
+            <figcaption>Estrutura climatizada</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <svg class="pet-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#FFF9F0" d="M0,36 C320,84 680,4 1040,48 C1240,72 1360,56 1440,32 L1440,80 L0,80 Z"/>
+      </svg>
+    </section>
+
+    <!-- PRÉ-AGENDAMENTO COM EXTRAS E PRODUTOS NO PROCEDIMENTO -->
+    <section id="agendamento" class="pet-section">
+      <div class="pet-container">
+        <div class="pet-section-head">
+          <span class="pet-eyebrow">Pré-Agendamento</span>
+          <h2>Reserve o horário do seu pet no WhatsApp</h2>
+          <p>Informe os dados do pet, escolha o serviço principal e marque os produtos ou cuidados extras desejados durante o atendimento.</p>
+        </div>
+
+        <form id="preAgendamentoForm" class="pet-form" novalidate>
+          <div class="pet-form-row">
+            <div class="pet-field">
+              <label for="tutorNome">Nome do tutor</label>
+              <input type="text" id="tutorNome" name="tutorNome" placeholder="Ex: Mariana Costa" required>
+            </div>
+
+            <div class="pet-field">
+              <label for="petNome">Nome do pet</label>
+              <input type="text" id="petNome" name="petNome" placeholder="Ex: Thor" required>
+            </div>
+
+            <div class="pet-field">
+              <label for="petPorte">Espécie e porte</label>
+              <select id="petPorte" name="petPorte">
+                <option value="Cão — Porte Pequeno">Cão — Porte Pequeno</option>
+                <option value="Cão — Porte Médio">Cão — Porte Médio</option>
+                <option value="Cão — Porte Grande">Cão — Porte Grande</option>
+                <option value="Gato">Gato</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="pet-form-row">
+            <div class="pet-field">
+              <label for="servicoSelecionado">Serviço principal</label>
+              <select id="servicoSelecionado" name="servicoSelecionado">
+                <option value="Somente Banho">Somente Banho</option>
+                <option value="Banho e Tosa">Banho e Tosa</option>
+                <option value="Tosa Higiênica">Tosa Higiênica</option>
+                <option value="Banho + Hidratação">Banho + Hidratação</option>
+              </select>
+            </div>
+
+            <div class="pet-field">
+              <label for="dataPreferencial">Data preferencial</label>
+              <input type="date" id="dataPreferencial" name="dataPreferencial" required>
+            </div>
+
+            <div class="pet-field">
+              <label for="periodoPreferencial">Período</label>
+              <select id="periodoPreferencial" name="periodoPreferencial">
+                <option value="manhã">Manhã</option>
+                <option value="tarde">Tarde</option>
+                <option value="qualquer horário">Qualquer horário</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- PRODUTOS E CUIDADOS ADICIONAIS NO PROCEDIMENTO -->
+          <div class="pet-extras-box">
+            <span class="pet-extras-title">Produtos e cuidados adicionais no atendimento (opcional)</span>
+            <p class="pet-extras-sub">Marque o que deseja incluir na hora do banho ou tosa:</p>
+
+            <div class="pet-extras-grid">
+              <label class="pet-check-card">
+                <input type="checkbox" name="adicionais" value="Shampoo Antipulgas (Linha Pet Society)">
+                <span>Shampoo Antipulgas (Pet Society)</span>
+              </label>
+
+              <label class="pet-check-card">
+                <input type="checkbox" name="adicionais" value="Shampoo Hipoalergênico">
+                <span>Shampoo Hipoalergênico</span>
+              </label>
+
+              <label class="pet-check-card">
+                <input type="checkbox" name="adicionais" value="Corte de unhas">
+                <span>Corte de unhas</span>
+              </label>
+
+              <label class="pet-check-card">
+                <input type="checkbox" name="adicionais" value="Aparar pelos (patas e rosto)">
+                <span>Aparar pelos (patas e rosto)</span>
+              </label>
+
+              <label class="pet-check-card">
+                <input type="checkbox" name="adicionais" value="Escovação de dentes">
+                <span>Escovação de dentes</span>
+              </label>
+
+              <label class="pet-check-card">
+                <input type="checkbox" name="adicionais" value="Hidratação de pelagem">
+                <span>Hidratação de pelagem</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="pet-field">
+            <label for="observacoesPet">Observações (raça, alergia, comportamento ou preferência de corte)</label>
+            <input type="text" id="observacoesPet" name="observacoesPet" placeholder="Ex: Shih Tzu, pelagem longa, prefiro tosa bebê">
+          </div>
+
+          <p id="formAviso" class="pet-form-msg" role="status" aria-live="polite"></p>
+
+          <button type="submit" class="pet-btn pet-btn-primary pet-btn-full">
+            Enviar Pré-Agendamento no WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO COM GOOGLE MAPS EMBED -->
+    <section id="localizacao" class="pet-section pet-section-soft">
+      <div class="pet-container pet-location-grid">
+        <div class="pet-location-card">
+          <span class="pet-eyebrow">Onde Estamos</span>
+          <h2>Fácil de chegar para trazer seu pet</h2>
+          <p>Venha nos visitar ou agende seu horário antes de sair de casa.</p>
+
+          <ul class="pet-location-list">
+            <li>
+              <strong>Endereço</strong>
+              <span>Rua das Acácias, 420 — Penha, São Paulo – SP</span>
+            </li>
+            <li>
+              <strong>Horário de Funcionamento</strong>
+              <span>Segunda a Sábado, das 09h às 19h</span>
+            </li>
+            <li>
+              <strong>Contato Direto</strong>
+              <span>(11) 94064-6240 • WhatsApp</span>
+            </li>
+          </ul>
+
+          <a class="pet-btn pet-btn-blue pet-btn-sm"
+             href="https://www.google.com/maps/search/?api=1&query=Penha+Sao+Paulo+SP"
+             target="_blank" rel="noopener">
+            Abrir rota no Google Maps
+          </a>
+        </div>
+
+        <div class="pet-map-frame">
+          <iframe
+            src="https://www.google.com/maps?q=Penha,+S%C3%A3o+Paulo+-+SP&output=embed"
+            title="Localização do Pet Shop no Google Maps"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ COM REDES SOCIAIS -->
+  <footer class="pet-footer">
+    <div class="pet-container pet-footer-grid">
+      <div class="pet-footer-brand">
+        <span class="pet-footer-title">Pet Shop</span>
+        <p>Banho, tosa e estética animal com carinho, produtos de qualidade e atendimento personalizado.</p>
+      </div>
+
+      <div class="pet-footer-links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#agendamento">Pré-Agendamento</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+        </ul>
+      </div>
+
+      <div class="pet-footer-social">
+        <h4>Redes Sociais</h4>
+        <div class="pet-social-list">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>Instagram</span>
+          </a>
+
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+            <span>Facebook</span>
+          </a>
+
+          <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+            </svg>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pet-container pet-footer-bottom">
+      <p>© <span id="anoAtual"></span> Pet Shop — Pet Shop &amp; Estética Animal. Pré-agendamento sujeito à confirmação da agenda.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante esquerda: Assinatura eDev -->
+  <a href="../index.html#templates" class="more-models-float" aria-label="Criado por eDev — Ver portfólio">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M15 5l4.5 4.5L8.5 20.5H4V16L15 5z"/>
+      <path d="M12.5 7.5l4.5 4.5"/>
+      <path d="M5 4v3M3.5 5.5h3"/>
+      <path d="M10.5 2.5v2M9.5 3.5h2"/>
+      <circle cx="7.5" cy="9" r="0.85" fill="#f59e0b" stroke="none"/>
+    </svg>
+    <span class="edev-wordmark"><span class="edev-e">e</span><span class="edev-dev">Dev</span></span>
+  </a>
+
+  <!-- Botão flutuante direita: WhatsApp fixo -->
+  <a class="whatsapp-float"
+     href="https://wa.me/5511940646240?text=Ol%C3%A1!%20Gostaria%20de%20informações%20sobre%20banho%20e%20tosa."
+     target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/>
+      <path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.8 3.6 13.4 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.4-8.4 8.4z"/>
+    </svg>
+  </a>
+
+  <script>
+    (function () {
+      const WHATSAPP_PETSHOP = "5511940646240";
+
+      const SERVICOS_DISPONIVEIS = [
+        "Somente Banho",
+        "Banho e Tosa",
+        "Tosa Higiênica",
+        "Banho + Hidratação"
+      ];
+
+      const anoEl = document.getElementById("anoAtual");
+      if (anoEl) anoEl.textContent = new Date().getFullYear();
+
+      const dataInput = document.getElementById("dataPreferencial");
+      if (dataInput) {
+        const hoje = new Date().toISOString().split("T")[0];
+        dataInput.min = hoje;
+        dataInput.value = hoje;
+      }
+
+      const servicoSelect = document.getElementById("servicoSelecionado");
+      const form = document.getElementById("preAgendamentoForm");
+      const aviso = document.getElementById("formAviso");
+
+      document.querySelectorAll(".select-service-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const nomeServico = btn.getAttribute("data-service");
+          if (nomeServico && SERVICOS_DISPONIVEIS.includes(nomeServico)) {
+            servicoSelect.value = nomeServico;
+          }
+          document.getElementById("agendamento").scrollIntoView({ behavior: "smooth" });
+        });
+      });
+
+      function formatarDataBR(isoDate) {
+        if (!isoDate) return "";
+        const partes = isoDate.split("-");
+        if (partes.length !== 3) return isoDate;
+        return `${partes[2]}/${partes[1]}/${partes[0]}`;
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const tutor = document.getElementById("tutorNome").value.trim();
+        const pet = document.getElementById("petNome").value.trim();
+        const porte = document.getElementById("petPorte").value;
+        const servico = servicoSelect.value;
+        const dataFormatada = formatarDataBR(dataInput.value);
+        const periodo = document.getElementById("periodoPreferencial").value;
+        const obs = document.getElementById("observacoesPet").value.trim();
+
+        const extrasSelecionados = Array.from(
+          document.querySelectorAll('input[name="adicionais"]:checked')
+        ).map((el) => el.value);
+
+        if (!tutor || !pet) {
+          aviso.textContent = "Por favor, informe o seu nome e o nome do seu pet.";
+          aviso.className = "pet-form-msg is-error";
+          return;
+        }
+
+        aviso.textContent = "";
+        aviso.className = "pet-form-msg";
+
+        const parteExtras = extrasSelecionados.length > 0
+          ? ` com adicionais: ${extrasSelecionados.join(", ")}`
+          : "";
+
+        const parteObs = obs ? ` (Obs: ${obs})` : "";
+
+        const mensagem = `Olá, sou ${tutor}, gostaria de agendar ${servico}${parteExtras} para o pet ${pet} (${porte}) no dia ${dataFormatada} no período da ${periodo}${parteObs}. Podemos confirmar?`;
+        const url = `https://wa.me/${WHATSAPP_PETSHOP}?text=${encodeURIComponent(mensagem)}`;
+
+        window.open(url, "_blank", "noopener");
+      });
+    })();
+  </script>
+</body>
+</html>
