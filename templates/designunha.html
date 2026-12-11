@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design de Unhas — Cuidado, Esmaltação &amp; Pré-Agendamento</title>
+    <meta name="description"
+        content="Serviços de unhas, tabela de valores, localização no mapa e pré-agendamento rápido direto no WhatsApp.">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235aa897'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ffffff'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/designunha.css">
+</head>
+
+<body>
+    <header class="mani-header">
+        <div class="mani-container mani-header-inner">
+            <a href="#inicio" class="mani-brand">
+                <span class="mani-brand-dot" aria-hidden="true"></span>
+                <span>Design de Unhas</span>
+            </a>
+
+            <nav class="mani-nav" id="maniNav" aria-label="Navegação principal">
+                <a href="#servicos">Valores &amp; Serviços</a>
+                <a href="#agendamento">Pré-Agendar</a>
+                <a href="#localizacao">Localização</a>
+            </nav>
+
+            <button type="button" class="mani-burger" id="maniBurger" aria-label="Abrir ou fechar menu"
+                aria-expanded="false" aria-controls="maniNav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="mani-showcase-wrap" aria-label="Vitrine de trabalhos de unhas">
+            <div class="mani-container">
+                <div class="mani-showcase">
+                    <div class="mani-carousel-track" id="maniCarousel">
+                        <div class="mani-slide is-active">
+                            <img src="../img/designunha/vitrine-1.jfif" alt="Esmaltação delicada nos pés">
+                        </div>
+                        <div class="mani-slide">
+                            <img src="../img/designunha/vitrine-2.jfif" alt="Cuidado e acabamento suave nas unhas dos pés">
+                        </div>
+                        <div class="mani-slide">
+                            <img src="../img/designunha/vitrine-3.jfif" alt="Spa e relaxamento para os pés">
+                        </div>
+                        <div class="mani-slide">
+                            <img src="../img/designunha/vitrine-4.jfif" alt="Esfoliação e hidratação dos pés">
+                        </div>
+                    </div>
+                    <div class="mani-carousel-dots" aria-hidden="true">
+                        <span class="is-active"></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="mani-section">
+            <div class="mani-container">
+                <div class="mani-section-head">
+                    <span class="mani-kicker">Tabela de Serviços</span>
+                    <h2>Escolha o serviço e pré-agende</h2>
+                    <p>Toque em qualquer serviço para ir direto ao formulário com tudo preenchido.</p>
+                </div>
+
+                <div class="mani-services-grid">
+                    <article class="mani-service-card select-service-btn" data-service="Design de Unhas Simples" role="button"
+                        tabindex="0" aria-label="Selecionar Design de Unhas Simples">
+                        <img src="../img/designunha/servico-alongamento.jfif" alt="Design de Unhas Simples">
+                        <div class="mani-service-info">
+                            <h3>Design de Unhas Simples</h3>
+                            <p>Formato natural e resistente com acabamento elegante.</p>
+                            <div class="mani-service-footer">
+                                <span class="mani-price">R$ 85</span>
+                                <span class="mani-action-link">Pré-agendar →</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="mani-service-card select-service-btn" data-service="Fibra de Vidro" role="button"
+                        tabindex="0" aria-label="Selecionar Fibra de Vidro">
+                        <img src="../img/designunha/servico-fibra.jfif" alt="Fibra de Vidro">
+                        <div class="mani-service-info">
+                            <h3>Fibra de Vidro</h3>
+                            <p>Alongamento delicado com leveza e naturalidade.</p>
+                            <div class="mani-service-footer">
+                                <span class="mani-price">R$ 110</span>
+                                <span class="mani-action-link">Pré-agendar →</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="mani-service-card select-service-btn" data-service="Banho de Gel"
+                        role="button" tabindex="0" aria-label="Selecionar Banho de Gel">
+                        <img src="../img/designunha/servico-banho-gel.jfif" alt="Banho de Gel">
+                        <div class="mani-service-info">
+                            <h3>Banho de Gel</h3>
+                            <p>Camada protetora de gel para fortalecer unhas naturais.</p>
+                            <div class="mani-service-footer">
+                                <span class="mani-price">R$ 70</span>
+                                <span class="mani-action-link">Pré-agendar →</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="mani-service-card select-service-btn" data-service="Manutenção de Unhas" role="button"
+                        tabindex="0" aria-label="Selecionar Manutenção de Unhas">
+                        <img src="../img/designunha/servico-manutencao.png" alt="Manutenção de Unhas">
+                        <div class="mani-service-info">
+                            <h3>Manutenção de Unhas</h3>
+                            <p>Nivelamento, correção de crescimento e brilho renovado.</p>
+                            <div class="mani-service-footer">
+                                <span class="mani-price">R$ 95</span>
+                                <span class="mani-action-link">Pré-agendar →</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="agendamento" class="mani-section mani-section-soft">
+            <div class="mani-container">
+                <div class="mani-section-head">
+                    <span class="mani-kicker">Pré-Agendamento</span>
+                    <h2>Envie seu pedido pelo WhatsApp</h2>
+                    <p>Informe seu nome, escolha a data e o período para enviar direto no WhatsApp.</p>
+                </div>
+
+                <form id="preAgendamentoForm" class="mani-form" novalidate>
+                    <div class="mani-selected-banner">
+                        <span>Serviço escolhido:</span>
+                        <strong id="servicoResumoTexto">Design de Unhas Simples — R$ 85</strong>
+                    </div>
+
+                    <select id="servicoSelecionado" class="mani-sr-only" aria-hidden="true" tabindex="-1">
+                        <option value="Design de Unhas Simples">Design de Unhas Simples</option>
+                        <option value="Fibra de Vidro">Fibra de Vidro</option>
+                        <option value="Banho de Gel">Banho de Gel</option>
+                        <option value="Manutenção de Unhas">Manutenção de Unhas</option>
+                    </select>
+
+                    <div class="mani-form-row">
+                        <div class="mani-field">
+                            <label for="clienteNome">Seu nome</label>
+                            <input type="text" id="clienteNome" name="clienteNome" placeholder="Digite seu nome" required>
+                        </div>
+
+                        <div class="mani-field">
+                            <label for="dataPreferencial">Data</label>
+                            <input type="date" id="dataPreferencial" name="dataPreferencial" required>
+                        </div>
+
+                        <div class="mani-field">
+                            <label for="periodoPreferencial">Período</label>
+                            <select id="periodoPreferencial" name="periodoPreferencial">
+                                <option value="manhã">Manhã</option>
+                                <option value="tarde">Tarde</option>
+                                <option value="noite">Noite</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <p id="formAviso" class="mani-form-msg" role="status" aria-live="polite"></p>
+
+                    <button type="submit" class="mani-btn mani-btn-primary mani-btn-full">
+                        Enviar no WhatsApp
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section id="localizacao" class="mani-section">
+            <div class="mani-container mani-location-grid">
+                <div class="mani-location-card">
+                    <span class="mani-kicker">Localização</span>
+                    <h2>Onde Estamos</h2>
+                    <p>Atendimento com horário marcado em local prático e de fácil acesso.</p>
+
+                    <ul class="mani-location-list">
+                        <li>
+                            <strong>Endereço</strong>
+                            <span>Rua das Acácias, 210 — Penha, São Paulo – SP</span>
+                        </li>
+                        <li>
+                            <strong>Horários</strong>
+                            <span>Terça a Sábado, das 09h às 19h</span>
+                        </li>
+                    </ul>
+
+                    <a class="mani-btn mani-btn-ghost mani-btn-full"
+                        href="https://www.google.com/maps/search/?api=1&query=Penha+Sao+Paulo+SP" target="_blank"
+                        rel="noopener">
+                        Abrir no Google Maps
+                    </a>
+                </div>
+
+                <div class="mani-map-frame">
+                    <iframe src="https://www.google.com/maps?q=Penha,+S%C3%A3o+Paulo+-+SP&output=embed"
+                        title="Localização de Design de Unhas no Google Maps" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mani-footer">
+        <div class="mani-container mani-footer-grid">
+            <div class="mani-footer-brand">
+                <span class="mani-footer-title">Design de Unhas</span>
+                <p>Cuidado, leveza e praticidade para agendar seu horário.</p>
+            </div>
+
+            <div class="mani-footer-links">
+                <h4>Atalhos</h4>
+                <ul>
+                    <li><a href="#servicos">Valores &amp; Serviços</a></li>
+                    <li><a href="#agendamento">Pré-Agendar</a></li>
+                    <li><a href="#localizacao">Localização</a></li>
+                </ul>
+            </div>
+
+            <div class="mani-footer-social">
+                <h4>Redes Sociais</h4>
+                <div class="mani-social-list">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                        <span>Facebook</span>
+                    </a>
+
+                    <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                        </svg>
+                        <span>TikTok</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mani-container mani-footer-bottom">
+            <p>© <span id="anoAtual"></span> Design de Unhas. Pré-agendamento sujeito à confirmação.</p>
+        </div>
+    </footer>
+
+    <a href="../index.html#templates" class="more-models-float" aria-label="Criado por eDev — Ver mais modelos">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#f59e0b" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 5l4.5 4.5L8.5 20.5H4V16L15 5z" />
+            <path d="M12.5 7.5l4.5 4.5" />
+            <path d="M5 4v3M3.5 5.5h3" />
+            <path d="M10.5 2.5v2M9.5 3.5h2" />
+            <circle cx="7.5" cy="9" r="0.85" fill="#f59e0b" stroke="none" />
+        </svg>
+        <span class="edev-wordmark"><span class="edev-e">e</span><span class="edev-dev">Dev</span></span>
+    </a>
+
+    <a class="whatsapp-float"
+        href="https://wa.me/5511940646240?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20de%20unhas."
+        target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+                d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z" />
+            <path
+                d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.8 3.6 13.4 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.4-8.4 8.4z" />
+        </svg>
+    </a>
+
+    <script>
+        (function () {
+            const WHATSAPP_PEDICURE = "5511940646240";
+
+            const SERVICOS_PRECO = {
+                "Design de Unhas Simples": "R$ 85",
+                "Fibra de Vidro": "R$ 110",
+                "Banho de Gel": "R$ 70",
+                "Manutenção de Unhas": "R$ 95"
+            };
+
+            const anoEl = document.getElementById("anoAtual");
+            if (anoEl) anoEl.textContent = new Date().getFullYear();
+
+            const burgerBtn = document.getElementById("maniBurger");
+            const navEl = document.getElementById("maniNav");
+
+            if (burgerBtn && navEl) {
+                burgerBtn.addEventListener("click", () => {
+                    const aberto = navEl.classList.toggle("is-open");
+                    burgerBtn.classList.toggle("is-open", aberto);
+                    burgerBtn.setAttribute("aria-expanded", String(aberto));
+                });
+
+                navEl.querySelectorAll("a").forEach((link) => {
+                    link.addEventListener("click", () => {
+                        navEl.classList.remove("is-open");
+                        burgerBtn.classList.remove("is-open");
+                        burgerBtn.setAttribute("aria-expanded", "false");
+                    });
+                });
+            }
+
+            const slides = document.querySelectorAll(".mani-slide");
+            const dots = document.querySelectorAll(".mani-carousel-dots span");
+            let slideAtual = 0;
+
+            if (slides.length > 1) {
+                setInterval(() => {
+                    slides[slideAtual].classList.remove("is-active");
+                    if (dots[slideAtual]) dots[slideAtual].classList.remove("is-active");
+
+                    slideAtual = (slideAtual + 1) % slides.length;
+
+                    slides[slideAtual].classList.add("is-active");
+                    if (dots[slideAtual]) dots[slideAtual].classList.add("is-active");
+                }, 3600);
+            }
+
+            const dataInput = document.getElementById("dataPreferencial");
+            if (dataInput) {
+                const hoje = new Date().toISOString().split("T")[0];
+                dataInput.min = hoje;
+                dataInput.value = hoje;
+            }
+
+            const servicoSelect = document.getElementById("servicoSelecionado");
+            const servicoResumoTexto = document.getElementById("servicoResumoTexto");
+            const form = document.getElementById("preAgendamentoForm");
+            const aviso = document.getElementById("formAviso");
+
+            function atualizarResumoServico() {
+                const servico = servicoSelect.value;
+                const valor = SERVICOS_PRECO[servico] || "";
+                servicoResumoTexto.textContent = valor ? `${servico} — ${valor}` : servico;
+            }
+
+            function selecionarServicoERolar(nomeServico) {
+                if (nomeServico && SERVICOS_PRECO[nomeServico]) {
+                    servicoSelect.value = nomeServico;
+                    atualizarResumoServico();
+                }
+                document.getElementById("agendamento").scrollIntoView({ behavior: "smooth" });
+            }
+
+            document.querySelectorAll(".select-service-btn").forEach((card) => {
+                card.addEventListener("click", () => {
+                    selecionarServicoERolar(card.getAttribute("data-service"));
+                });
+                card.addEventListener("keydown", (e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        selecionarServicoERolar(card.getAttribute("data-service"));
+                    }
+                });
+            });
+
+            function formatarDataBR(isoDate) {
+                if (!isoDate) return "";
+                const partes = isoDate.split("-");
+                if (partes.length !== 3) return isoDate;
+                return `${partes[2]}/${partes[1]}/${partes[0]}`;
+            }
+
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                const nome = document.getElementById("clienteNome").value.trim();
+                const servico = servicoSelect.value;
+                const valor = SERVICOS_PRECO[servico] || "a consultar";
+                const dataFormatada = formatarDataBR(dataInput.value);
+                const periodo = document.getElementById("periodoPreferencial").value;
+
+                if (!nome) {
+                    aviso.textContent = "Por favor, informe seu nome.";
+                    aviso.className = "mani-form-msg is-error";
+                    return;
+                }
+
+                aviso.textContent = "";
+                aviso.className = "mani-form-msg";
+
+                const mensagem = `Olá, sou ${nome}, gostaria de pré-agendar ${servico} (${valor}) para o dia ${dataFormatada} no período da ${periodo}, podemos confirmar?`;
+                const url = `https://wa.me/${WHATSAPP_PEDICURE}?text=${encodeURIComponent(mensagem)}`;
+
+                window.open(url, "_blank", "noopener");
+            });
+
+            atualizarResumoServico();
+        })();
+    </script>
+</body>
+
+</html>
