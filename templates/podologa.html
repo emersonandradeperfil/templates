@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Podologia — Cuidado e Saúde dos Pés</title>
+    <meta name="description"
+        content="Atendimento especializado em podologia, tabela transparente de valores, localização e pré-agendamento rápido pelo WhatsApp.">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234ea88a'/%3E%3Cpath d='M16 7c-3.8 0-6.5 3.1-6.5 7 0 4.5 2.7 9 6.5 11 3.8-2 6.5-6.5 6.5-11 0-3.9-2.7-7-6.5-7zm0 10.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4z' fill='%23ffffff'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/podologa.css">
+</head>
+
+<body>
+    <header class="podo-header">
+        <div class="podo-container podo-header-inner">
+            <a href="#inicio" class="podo-brand">
+                <span class="podo-brand-mark" aria-hidden="true"></span>
+                <span>Podologia</span>
+            </a>
+
+            <nav class="podo-nav" aria-label="Navegação principal">
+                <a href="#servicos">Valores &amp; Serviços</a>
+                <a href="#agendamento">Pré-Agendar</a>
+                <a href="#localizacao">Localização</a>
+            </nav>
+
+            <a href="#agendamento" class="podo-btn podo-btn-primary podo-btn-sm">Pré-Agendar</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO COM CARROSSEL AUTOMÁTICO (VITRINE LIMPA) -->
+        <section id="inicio" class="podo-hero">
+            <div class="podo-container podo-hero-grid">
+                <div class="podo-hero-copy">
+                    <!-- <span class="podo-kicker">Saúde, Alívio &amp; Bem-Estar</span> -->
+                    <h1>Podóloga Marta</h1>
+                    <!-- <p>
+                        Consulte os procedimentos e valores abaixo, escolha o atendimento ideal e envie seu
+                        pré-agendamento direto pelo WhatsApp, sem complicação.
+                    </p> -->
+                    <!-- <div class="podo-hero-actions">
+                        <a href="#servicos" class="podo-btn podo-btn-primary">Ver Tabela de Valores</a>
+                        <a href="#agendamento" class="podo-btn podo-btn-ghost">Agendar Horário</a>
+                    </div> -->
+                </div>
+
+                <div class="podo-showcase" aria-label="Vitrine de cuidados podológicos">
+                    <div class="podo-carousel-track" id="podoCarousel">
+                        <div class="podo-slide is-active">
+                            <img src="../img/podologia/vitrine-1.jpg" alt="Atendimento clínico de podologia com higiene e conforto">
+                        </div>
+                        <div class="podo-slide">
+                            <img src="../img/podologia/vitrine-2.jpg" alt="Cuidado delicado e hidratação profunda dos pés">
+                        </div>
+                        <div class="podo-slide">
+                            <img src="../img/podologia/vitrine-3.jpg" alt="Ambiente claro, esterilizado e acolhedor">
+                        </div>
+                    </div>
+                    <div class="podo-carousel-dots" aria-hidden="true">
+                        <span class="is-active"></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TABELA DE VALORES COM FOTOS -->
+        <section id="servicos" class="podo-section">
+            <div class="podo-container">
+                <div class="podo-section-head">
+                    <span class="podo-kicker">Tabela Transparente</span>
+                    <h2>Procedimentos e Valores</h2>
+                    <p>Toque no procedimento desejado para preencher o pré-agendamento automaticamente.</p>
+                </div>
+
+                <div class="podo-services-grid">
+                    <article class="podo-card">
+                        <img src="../img/podologia/servico-tradicional.jpg" alt="Podologia Tradicional">
+                        <div class="podo-card-body">
+                            <div class="podo-card-top">
+                                <h3>Podologia Tradicional</h3>
+                                <span class="podo-price">R$ 140</span>
+                            </div>
+                            <p>Corte técnico das unhas, limpeza completa, remoção de calosidades leves e hidratação.</p>
+                            <button type="button" class="podo-btn podo-btn-outline select-service-btn"
+                                data-service="Podologia Tradicional">
+                                Pré-agendar este serviço
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="podo-card">
+                        <img src="../img/podologia/servico-unha-encravada.jfif" alt="Tratamento de Unha Encravada">
+                        <div class="podo-card-body">
+                            <div class="podo-card-top">
+                                <h3>Unha Encravada</h3>
+                                <span class="podo-price">R$ 180</span>
+                            </div>
+                            <p>Desencravamento técnico cuidadoso com alívio imediato do desconforto e curativo.</p>
+                            <button type="button" class="podo-btn podo-btn-outline select-service-btn"
+                                data-service="Unha Encravada">
+                                Pré-agendar este serviço
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="podo-card">
+                        <img src="../img/podologia/servico-ortese.jfif" alt="Órtese para Correção da Unha">
+                        <div class="podo-card-body">
+                            <div class="podo-card-top">
+                                <h3>Órtese Ungueal</h3>
+                                <span class="podo-price">R$ 120</span>
+                            </div>
+                            <p>Aplicação de lâmina corretiva para alinhar a curvatura da unha e evitar que encrave.</p>
+                            <button type="button" class="podo-btn podo-btn-outline select-service-btn"
+                                data-service="Órtese Ungueal">
+                                Pré-agendar este serviço
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="podo-card">
+                        <img src="../img/podologia/servico-micose.jfif" alt="Tratamento de Micose e Fototerapia">
+                        <div class="podo-card-body">
+                            <div class="podo-card-top">
+                                <h3>Micose &amp; Fototerapia</h3>
+                                <span class="podo-price">R$ 160</span>
+                            </div>
+                            <p>Limpeza técnica da lâmina ungueal associada à aplicação de laser terapêutico.</p>
+                            <button type="button" class="podo-btn podo-btn-outline select-service-btn"
+                                data-service="Micose & Fototerapia">
+                                Pré-agendar este serviço
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="podo-card">
+                        <img src="../img/podologia/servico-diabetico.jfif" alt="Cuidado para Pés Diabéticos">
+                        <div class="podo-card-body">
+                            <div class="podo-card-top">
+                                <h3>Pés Diabéticos</h3>
+                                <span class="podo-price">R$ 190</span>
+                            </div>
+                            <p>Avaliação preventiva, corte seguro sem riscos e hidratação específica protetora.</p>
+                            <button type="button" class="podo-btn podo-btn-outline select-service-btn"
+                                data-service="Pés Diabéticos">
+                                Pré-agendar este serviço
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="podo-card">
+                        <img src="../img/podologia/servico-spa.jfif" alt="Reflexologia e Spa dos Pés">
+                        <div class="podo-card-body">
+                            <div class="podo-card-top">
+                                <h3>Reflexologia &amp; Spa</h3>
+                                <span class="podo-price">R$ 110</span>
+                            </div>
+                            <p>Esfoliação suave, massagem relaxante nos pontos de tensão e hidratação profunda.</p>
+                            <button type="button" class="podo-btn podo-btn-outline select-service-btn"
+                                data-service="Reflexologia & Spa">
+                                Pré-agendar este serviço
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRÉ-AGENDAMENTO RÁPIDO -->
+        <section id="agendamento" class="podo-section podo-section-soft">
+            <div class="podo-container">
+                <div class="podo-section-head">
+                    <span class="podo-kicker">Agendamento Simples</span>
+                    <h2>Solicite seu horário pelo WhatsApp</h2>
+                    <p>Preencha apenas o essencial e envie a mensagem pronta em um clique.</p>
+                </div>
+
+                <form id="preAgendamentoForm" class="podo-form" novalidate>
+                    <div class="podo-form-row">
+                        <div class="podo-field">
+                            <label for="clienteNome">Seu nome</label>
+                            <input type="text" id="clienteNome" name="clienteNome" placeholder="Ex: Helena Costa" required>
+                        </div>
+
+                        <div class="podo-field">
+                            <label for="servicoSelecionado">Procedimento desejado</label>
+                            <select id="servicoSelecionado" name="servicoSelecionado">
+                                <option value="Podologia Tradicional">Podologia Tradicional</option>
+                                <option value="Unha Encravada">Unha Encravada</option>
+                                <option value="Órtese Ungueal">Órtese Ungueal</option>
+                                <option value="Micose & Fototerapia">Micose &amp; Fototerapia</option>
+                                <option value="Pés Diabéticos">Pés Diabéticos</option>
+                                <option value="Reflexologia & Spa">Reflexologia &amp; Spa</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="podo-form-row">
+                        <div class="podo-field">
+                            <label for="dataPreferencial">Data preferencial</label>
+                            <input type="date" id="dataPreferencial" name="dataPreferencial" required>
+                        </div>
+
+                        <div class="podo-field">
+                            <label for="periodoPreferencial">Período</label>
+                            <select id="periodoPreferencial" name="periodoPreferencial">
+                                <option value="manhã">Manhã</option>
+                                <option value="tarde">Tarde</option>
+                                <option value="qualquer horário">Qualquer horário</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="podo-price-preview">
+                        <span>Valor de referência do procedimento:</span>
+                        <strong id="valorServicoTexto">R$ 140</strong>
+                    </div>
+
+                    <p id="formAviso" class="podo-form-msg" role="status" aria-live="polite"></p>
+
+                    <button type="submit" class="podo-btn podo-btn-primary podo-btn-full">
+                        Enviar Pré-Agendamento no WhatsApp
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- LOCALIZAÇÃO COM GOOGLE MAPS -->
+        <section id="localizacao" class="podo-section">
+            <div class="podo-container podo-location-grid">
+                <div class="podo-location-card">
+                    <span class="podo-kicker">Onde Estamos</span>
+                    <h2>Localização &amp; Horários</h2>
+                    <p>Espaço higienizado, climatizado e de fácil acesso com hora marcada.</p>
+
+                    <ul class="podo-location-list">
+                        <li>
+                            <strong>Endereço</strong>
+                            <span>Av. Principal, 850 — Sala 14, Penha, São Paulo – SP</span>
+                        </li>
+                        <li>
+                            <strong>Horário de Atendimento</strong>
+                            <span>Segunda a Sexta, das 08h às 19h • Sábado, das 08h às 14h</span>
+                        </li>
+                        <li>
+                            <strong>Contato Direto</strong>
+                            <span>(11) 94064-6240 • WhatsApp</span>
+                        </li>
+                    </ul>
+
+                    <a class="podo-btn podo-btn-outline"
+                       href="https://www.google.com/maps/search/?api=1&query=Penha+Sao+Paulo+SP"
+                       target="_blank" rel="noopener">
+                        Abrir rota no Google Maps
+                    </a>
+                </div>
+
+                <div class="podo-map-frame">
+                    <iframe
+                        src="https://www.google.com/maps?q=Penha,+S%C3%A3o+Paulo+-+SP&output=embed"
+                        title="Localização de Podologia no Google Maps"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ COM REDES SOCIAIS -->
+    <footer class="podo-footer">
+        <div class="podo-container podo-footer-grid">
+            <div class="podo-footer-brand">
+                <span class="podo-footer-title">Podologia</span>
+                <p>Atendimento especializado, biossegurança e conforto para a saúde dos seus pés.</p>
+            </div>
+
+            <!-- <div class="podo-footer-links">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#servicos">Valores &amp; Serviços</a></li>
+                    <li><a href="#agendamento">Pré-Agendar</a></li>
+                    <li><a href="#localizacao">Localização</a></li>
+                </ul>
+            </div> -->
+
+            <div class="podo-footer-social">
+                <h4>Redes Sociais</h4>
+                <div class="podo-social-list">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                        </svg>
+                        <span>Facebook</span>
+                    </a>
+
+                    <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+                        </svg>
+                        <span>TikTok</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="podo-container podo-footer-bottom">
+            <p>© <span id="anoAtual"></span> Podologia. Pré-agendamento sujeito à confirmação da agenda.</p>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante esquerda: Assinatura eDev -->
+    <a href="../index.html#templates" class="more-models-float" aria-label="Criado por eDev — Ver mais modelos">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#f59e0b" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 5l4.5 4.5L8.5 20.5H4V16L15 5z" />
+            <path d="M12.5 7.5l4.5 4.5" />
+            <path d="M5 4v3M3.5 5.5h3" />
+            <path d="M10.5 2.5v2M9.5 3.5h2" />
+            <circle cx="7.5" cy="9" r="0.85" fill="#f59e0b" stroke="none" />
+        </svg>
+        <span class="edev-wordmark"><span class="edev-e">e</span><span class="edev-dev">Dev</span></span>
+    </a>
+
+    <!-- Botão flutuante direita: WhatsApp fixo -->
+    <a class="whatsapp-float"
+        href="https://wa.me/5511940646240?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20atendimento%20de%20podologia."
+        target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+                d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z" />
+            <path
+                d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.8 3.6 13.4 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.4-8.4 8.4z" />
+        </svg>
+    </a>
+
+    <script>
+        (function () {
+            const WHATSAPP_PODOLOGIA = "5511940646240";
+
+            const SERVICOS_PRECO = {
+                "Podologia Tradicional": "R$ 140",
+                "Unha Encravada": "R$ 180",
+                "Órtese Ungueal": "R$ 120",
+                "Micose & Fototerapia": "R$ 160",
+                "Pés Diabéticos": "R$ 190",
+                "Reflexologia & Spa": "R$ 110"
+            };
+
+            const anoEl = document.getElementById("anoAtual");
+            if (anoEl) anoEl.textContent = new Date().getFullYear();
+
+            // Carrossel automático de vitrine (sem necessidade de clique)
+            const slides = document.querySelectorAll(".podo-slide");
+            const dots = document.querySelectorAll(".podo-carousel-dots span");
+            let slideAtual = 0;
+
+            if (slides.length > 1) {
+                setInterval(() => {
+                    slides[slideAtual].classList.remove("is-active");
+                    if (dots[slideAtual]) dots[slideAtual].classList.remove("is-active");
+
+                    slideAtual = (slideAtual + 1) % slides.length;
+
+                    slides[slideAtual].classList.add("is-active");
+                    if (dots[slideAtual]) dots[slideAtual].classList.add("is-active");
+                }, 3800);
+            }
+
+            const dataInput = document.getElementById("dataPreferencial");
+            if (dataInput) {
+                const hoje = new Date().toISOString().split("T")[0];
+                dataInput.min = hoje;
+                dataInput.value = hoje;
+            }
+
+            const servicoSelect = document.getElementById("servicoSelecionado");
+            const valorServicoTexto = document.getElementById("valorServicoTexto");
+            const form = document.getElementById("preAgendamentoForm");
+            const aviso = document.getElementById("formAviso");
+
+            function atualizarValor() {
+                const servico = servicoSelect.value;
+                valorServicoTexto.textContent = SERVICOS_PRECO[servico] || "Sob consulta";
+            }
+
+            servicoSelect.addEventListener("change", atualizarValor);
+
+            document.querySelectorAll(".select-service-btn").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const nomeServico = btn.getAttribute("data-service");
+                    if (nomeServico && SERVICOS_PRECO[nomeServico]) {
+                        servicoSelect.value = nomeServico;
+                        atualizarValor();
+                    }
+                    document.getElementById("agendamento").scrollIntoView({ behavior: "smooth" });
+                });
+            });
+
+            function formatarDataBR(isoDate) {
+                if (!isoDate) return "";
+                const partes = isoDate.split("-");
+                if (partes.length !== 3) return isoDate;
+                return `${partes[2]}/${partes[1]}/${partes[0]}`;
+            }
+
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                const nome = document.getElementById("clienteNome").value.trim();
+                const servico = servicoSelect.value;
+                const valor = SERVICOS_PRECO[servico] || "a consultar";
+                const dataFormatada = formatarDataBR(dataInput.value);
+                const periodo = document.getElementById("periodoPreferencial").value;
+
+                if (!nome) {
+                    aviso.textContent = "Por favor, informe seu nome para o pré-agendamento.";
+                    aviso.className = "podo-form-msg is-error";
+                    return;
+                }
+
+                aviso.textContent = "";
+                aviso.className = "podo-form-msg";
+
+                const mensagem = `Olá, sou ${nome}, gostaria de pré-agendar ${servico} (${valor}) para o dia ${dataFormatada} no período da ${periodo}, podemos confirmar?`;
+                const url = `https://wa.me/${WHATSAPP_PODOLOGIA}?text=${encodeURIComponent(mensagem)}`;
+
+                window.open(url, "_blank", "noopener");
+            });
+
+            atualizarValor();
+        })();
+    </script>
+</body>
+
+</html>
