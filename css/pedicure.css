@@ -1,0 +1,137 @@
+/* ==========================================================================
+   TEMPLATE PEDICURE — PALETA VERDE-ÁGUA SUAVE & CREME DELICADO
+   ========================================================================== */
+:root {
+  --bg-page: #f7fcfb;
+  --bg-surface: #ffffff;
+  --bg-soft: #eaf6f3;
+  --bg-cream: #fbf8f4;
+  --border-subtle: #d3ebe5;
+  --border-accent: #9fd3c7;
+  --text-primary: #1b312d;
+  --text-secondary: #526e68;
+  --accent: #5aa897;
+  --accent-hover: #438a7a;
+  --accent-light: #e0f3ee;
+  --accent-soft: #c7e6de;
+  --whatsapp: #25d366;
+  --whatsapp-dark: #1da851;
+  --shadow-card: 0 12px 28px -16px rgba(27, 49, 45, 0.14);
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); background-color: var(--bg-page); color: var(--text-primary); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+.mani-container { max-width: 1060px; margin: 0 auto; padding: 0 18px; }
+.mani-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.mani-header { position: sticky; top: 0; z-index: 120; background: rgba(247, 252, 251, 0.94); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-subtle); }
+.mani-header-inner { height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.mani-brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--text-primary); text-decoration: none; }
+.mani-brand-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--accent); }
+.mani-nav { display: flex; gap: 24px; }
+.mani-nav a { color: var(--text-secondary); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.2s ease; }
+.mani-nav a:hover { color: var(--accent-hover); }
+
+.mani-burger { display: none; width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--border-subtle); background: var(--bg-surface); flex-direction: column; align-items: center; justify-content: center; gap: 4px; cursor: pointer; }
+.mani-burger span { width: 18px; height: 2px; border-radius: 2px; background: var(--text-primary); transition: transform 0.2s ease, opacity 0.2s ease; }
+.mani-burger.is-open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.mani-burger.is-open span:nth-child(2) { opacity: 0; }
+.mani-burger.is-open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+.mani-showcase-wrap { padding: 20px 0 10px; }
+.mani-showcase { position: relative; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-card); background: var(--bg-soft); }
+.mani-carousel-track { position: relative; width: 100%; height: 360px; }
+.mani-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 0.75s ease-in-out; pointer-events: none; }
+.mani-slide.is-active { opacity: 1; }
+.mani-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mani-carousel-dots { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 7px; padding: 6px 10px; border-radius: var(--radius-pill); background: rgba(255, 255, 255, 0.88); }
+.mani-carousel-dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-soft); transition: background 0.3s ease, transform 0.3s ease; }
+.mani-carousel-dots span.is-active { background: var(--accent); transform: scale(1.2); }
+
+.mani-section { padding: 46px 0; }
+.mani-section-soft { background: var(--bg-soft); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+.mani-section-head { margin-bottom: 24px; }
+.mani-kicker { display: inline-block; font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-hover); margin-bottom: 6px; }
+.mani-section-head h2 { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2rem); color: var(--text-primary); margin-bottom: 4px; }
+.mani-section-head p { color: var(--text-secondary); font-size: 0.94rem; }
+
+.mani-services-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.mani-service-card { display: grid; grid-template-columns: 145px 1fr; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-card); cursor: pointer; transition: transform 0.2s ease, border-color 0.2s ease; }
+.mani-service-card:hover { transform: translateY(-3px); border-color: var(--border-accent); }
+.mani-service-card img { width: 100%; height: 100%; min-height: 135px; object-fit: cover; display: block; background: var(--bg-soft); }
+.mani-service-info { padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+.mani-service-info h3 { font-family: var(--font-display); font-size: 1.08rem; color: var(--text-primary); }
+.mani-service-info p { color: var(--text-secondary); font-size: 0.86rem; line-height: 1.45; }
+.mani-service-footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 4px; }
+.mani-price { font-weight: 800; font-size: 0.98rem; color: var(--accent-hover); background: var(--accent-light); padding: 3px 11px; border-radius: var(--radius-pill); }
+.mani-action-link { font-size: 0.84rem; font-weight: 700; color: var(--accent-hover); }
+
+.mani-form { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow-card); display: flex; flex-direction: column; gap: 16px; }
+.mani-selected-banner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 12px 16px; border-radius: 12px; background: var(--accent-light); border: 1px solid var(--border-accent); font-size: 0.9rem; }
+.mani-selected-banner strong { color: var(--accent-hover); font-size: 1rem; }
+.mani-form-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.mani-field { display: flex; flex-direction: column; gap: 6px; }
+.mani-field label { font-size: 0.85rem; font-weight: 700; color: var(--text-primary); }
+.mani-field input, .mani-field select { width: 100%; padding: 11px 14px; border-radius: 12px; border: 1px solid var(--border-subtle); background: var(--bg-cream); color: var(--text-primary); font-family: var(--font-body); font-size: 0.94rem; }
+.mani-field input:focus, .mani-field select:focus { outline: none; border-color: var(--accent); background: #ffffff; }
+.mani-form-msg { font-size: 0.86rem; min-height: 18px; }
+.mani-form-msg.is-error { color: #c2410c; font-weight: 600; }
+
+.mani-btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 20px; border-radius: var(--radius-pill); font-family: var(--font-body); font-weight: 700; font-size: 0.92rem; text-decoration: none; border: none; cursor: pointer; transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease; }
+.mani-btn-full { width: 100%; }
+.mani-btn-primary { background: var(--accent); color: #ffffff; box-shadow: 0 10px 22px -10px rgba(90, 168, 151, 0.55); }
+.mani-btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); }
+.mani-btn-ghost { background: var(--accent-light); color: var(--accent-hover); border: 1px solid var(--border-accent); }
+.mani-btn-ghost:hover { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+
+.mani-location-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 24px; align-items: stretch; }
+.mani-location-card { background: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+.mani-location-card h2 { font-family: var(--font-display); font-size: 1.65rem; color: var(--text-primary); }
+.mani-location-card p { color: var(--text-secondary); font-size: 0.92rem; }
+.mani-location-list { list-style: none; display: grid; gap: 10px; }
+.mani-location-list li { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 10px 14px; }
+.mani-location-list strong { display: block; font-size: 0.82rem; color: var(--text-primary); }
+.mani-location-list span { font-size: 0.9rem; color: var(--text-secondary); }
+
+.mani-map-frame { position: relative; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-card); width: 100%; height: 320px; min-height: 320px; background: var(--bg-soft); }
+.mani-map-frame iframe { position: absolute; top: 0; left: 0; width: 100% !important; height: 100% !important; max-width: 100%; min-height: 320px; border: 0; display: block; }
+
+.mani-footer { background: var(--bg-soft); border-top: 1px solid var(--border-subtle); padding: 40px 0 90px; color: var(--text-secondary); font-size: 0.9rem; }
+.mani-footer-grid { display: grid; grid-template-columns: 1.2fr 0.8fr 1fr; gap: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--border-subtle); }
+.mani-footer-title { display: inline-block; font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+.mani-footer-brand p { font-size: 0.88rem; max-width: 30ch; }
+.mani-footer h4 { font-size: 0.92rem; font-weight: 700; color: var(--text-primary); margin-bottom: 10px; }
+.mani-footer-links ul { list-style: none; display: grid; gap: 6px; }
+.mani-footer-links a { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.88rem; }
+.mani-footer-links a:hover { color: var(--accent-hover); }
+.mani-social-list { display: flex; flex-direction: column; gap: 8px; }
+.mani-social-list a { display: inline-flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-primary); text-decoration: none; font-weight: 600; font-size: 0.86rem; transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease; }
+.mani-social-list a:hover { background: var(--accent-light); border-color: var(--border-accent); color: var(--accent-hover); }
+.mani-footer-bottom { padding-top: 16px; text-align: center; font-size: 0.82rem; }
+
+.more-models-float { position: fixed; left: 20px; bottom: 22px; z-index: 200; display: inline-flex; align-items: center; gap: 7px; padding: 9px 15px; border-radius: var(--radius-pill); background: #14110f; border: 1px solid rgba(245, 158, 11, 0.35); text-decoration: none; font-size: 0.88rem; font-weight: 800; letter-spacing: -0.02em; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28); transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease; }
+.more-models-float:hover { transform: translateY(-2px); background: #1d1916; border-color: #f59e0b; }
+.more-models-float svg { flex-shrink: 0; }
+.edev-wordmark { display: inline-flex; align-items: baseline; line-height: 1; }
+.edev-e { color: #ffffff; }
+.edev-dev { color: #f59e0b; }
+
+.whatsapp-float { position: fixed; right: 22px; bottom: 22px; width: 58px; height: 58px; border-radius: 50%; background: var(--whatsapp); color: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 14px 30px -10px rgba(37, 211, 102, 0.65); z-index: 250; transition: transform 0.2s ease, background 0.2s ease; }
+.whatsapp-float:hover { transform: scale(1.08); background: var(--whatsapp-dark); }
+.whatsapp-float svg { width: 28px; height: 28px; }
+
+@media (max-width: 820px) {
+  .mani-burger { display: inline-flex; }
+  .mani-nav { display: none; position: absolute; top: 66px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg-surface); border-bottom: 1px solid var(--border-subtle); box-shadow: var(--shadow-card); }
+  .mani-nav.is-open { display: flex; }
+  .mani-nav a { padding: 14px 18px; border-top: 1px solid var(--border-subtle); }
+  .mani-carousel-track { height: 230px; }
+  .mani-services-grid, .mani-form-row, .mani-location-grid, .mani-footer-grid { grid-template-columns: 1fr; }
+  .mani-service-card { grid-template-columns: 118px 1fr; }
+}
